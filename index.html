@@ -6,152 +6,201 @@
     <title>Network Superstar</title>
     <meta
       name="description"
-      content="Network Superstar is a fast IT career game about tickets, incidents, networking skills, ranks, badges, and becoming the teammate everyone wants on shift."
+      content="Network Superstar is a pixel-art IT career game about tickets, outages, the network monitor and climbing from Network Noob to Network Superstar."
     >
-    <meta name="theme-color" content="#070a16">
+    <meta name="theme-color" content="#0b0f1f">
     <meta property="og:title" content="Network Superstar">
     <meta property="og:description" content="Clock in, clear tickets, tame incidents, and level up from network noob to Network Superstar.">
     <meta property="og:image" content="/assets/nss_loading_screen.png">
     <link rel="icon" href="/assets/app-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Silkscreen&display=swap">
     <link rel="stylesheet" href="/styles.css">
+    <script>document.documentElement.classList.add('js');</script>
   </head>
   <body>
+    <a class="skip" href="#main">Skip to content</a>
     <header class="site-header">
-      <a class="brand" href="/" aria-label="Network Superstar home">
-        <img src="/assets/app-icon.png" alt="" class="brand-icon">
-        <span>Network Superstar</span>
-      </a>
-      <nav aria-label="Primary navigation">
-        <a href="#game">Game</a>
-        <a href="#features">Features</a>
-        <a href="/privacy">Privacy</a>
-        <a href="mailto:team.superstar@proton.me">Contact</a>
-      </nav>
+      <div class="container site-header__bar">
+        <a class="brand" href="/" aria-label="Network Superstar home">
+          <img src="/assets/app-icon-128.png" alt="" class="brand-icon" width="40" height="40">
+          <span>Network Superstar</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="#game">Game</a>
+          <a href="#features">Features</a>
+          <a href="/privacy">Privacy</a>
+          <a href="mailto:team.superstar@proton.me">Contact</a>
+        </nav>
+      </div>
     </header>
 
-    <main>
+    <main id="main">
       <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="eyebrow">A daily operations console for networking fans</p>
-          <h1 id="hero-title">Clock in. Clear tickets. Become a Network Superstar.</h1>
-          <p class="hero-lede">
-            Welcome to the NOC, rookie. Network Superstar is a fast, text-driven IT career game where
-            you troubleshoot real-feeling problems, grow your reputation, and climb from network noob
-            to the teammate everyone wants on shift.
-          </p>
-          <div class="hero-actions" aria-label="Page actions">
-            <a class="button primary" href="#game">Enter the NOC</a>
-            <a class="app-store-button" href="https://apps.apple.com/us/app/network-superstar/id6776142259" aria-label="Download Network Superstar on the App Store">
-              <span class="app-store-icon" aria-hidden="true">A</span>
-              <span>
-                <small>Download on the</small>
-                App Store
-              </span>
-            </a>
-            <a class="button secondary" href="/privacy">Privacy Policy</a>
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <h1 id="hero-title">Clock in. Clear tickets. Become a Network Superstar.</h1>
+            <p class="lead">A pixel-art IT career game, from Network Noob to Network&nbsp;Superstar.</p>
+            <div class="actions" aria-label="Page actions">
+              <a class="btn btn--primary" href="https://apps.apple.com/us/app/network-superstar/id6776142259" aria-label="Download Network Superstar on the App Store">Download on the App Store</a>
+              <a class="text-link" href="#game">Enter the NOC</a>
+            </div>
+          </div>
+          <div class="hero__art" aria-label="Network Superstar artwork">
+            <figure class="frame frame--key" data-slot="key-art" data-alt="Network Superstar key art">
+              <img src="/assets/nss-key-art.webp" width="720" height="1520" alt="Network Superstar game artwork with two network technicians" fetchpriority="high">
+            </figure>
+            <figure class="frame frame--desk" data-slot="hero-desk" data-kind="product" data-alt="The 2.0 workstation">
+              <img src="/assets/nss-desk.webp" width="720" height="1454" alt="The pixel-art workstation with the Learning lab open" fetchpriority="high">
+            </figure>
           </div>
         </div>
-        <div class="hero-art" aria-label="Network Superstar artwork">
-          <img src="/assets/nss_loading_screen.png" alt="Network Superstar game artwork with two network technicians">
-        </div>
       </section>
 
-      <section id="game" class="section intro-section" aria-labelledby="game-title">
-        <div class="section-heading">
-          <p class="eyebrow">Build. Protect. Connect. Win.</p>
-          <h2 id="game-title">This is not a sleepy flashcard app.</h2>
-        </div>
-        <div class="console-panel">
-          <p>
-            Pick your workplace, create your player, and start taking on the kind of problems real IT
-            teams see every day: DNS weirdness, cabling issues, VLAN trouble, DHCP headaches, routing
-            questions, wireless complaints, security risks, latency, bandwidth bottlenecks, and more.
-          </p>
-          <p>
-            Every shift gives you choices. Work the queue, respond to incidents before they snowball,
-            study when you need to sharpen up, and manage your energy so you do not burn out mid-shift.
-          </p>
-        </div>
-      </section>
-
-      <section id="features" class="section" aria-labelledby="features-title">
-        <div class="section-heading">
-          <p class="eyebrow">What you will do</p>
-          <h2 id="features-title">Run the shift like it matters.</h2>
-        </div>
-        <div class="feature-grid">
-          <article class="feature-card">
-            <h3>Close the queue</h3>
-            <p>Work tickets, choose the best first action, and keep follow-up work from piling up.</p>
-          </article>
-          <article class="feature-card">
-            <h3>Tame incidents</h3>
-            <p>Respond to outages, blinking dashboards, risky changes, and the little mysteries that make IT work interesting.</p>
-          </article>
-          <article class="feature-card">
-            <h3>Level up your career</h3>
-            <p>Earn XP, reputation, salary growth, ranks, badges, streaks, and Game Center achievements.</p>
-          </article>
-          <article class="feature-card">
-            <h3>Make it yours</h3>
-            <p>Choose original retro-inspired background music, customize your console, swap app icons, and hunt for hidden details.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section rank-section" aria-labelledby="rank-title">
-        <div class="section-heading">
-          <p class="eyebrow">Career ladder</p>
-          <h2 id="rank-title">From first login to final boss energy.</h2>
-        </div>
-        <div class="rank-layout">
-          <img src="/assets/rank-network-engineer.png" alt="Network Engineer rank badge">
-          <ol class="rank-list">
-            <li>Network Noob</li>
-            <li>Help Desk Network Tech</li>
-            <li>Network Administrator</li>
-            <li>Network Engineer</li>
-            <li>Senior Network Engineer</li>
-            <li>Network Architect</li>
-            <li>Network Superstar</li>
-          </ol>
-          <img src="/assets/rank-network-superstar.png" alt="Network Superstar rank badge">
-        </div>
-      </section>
-
-      <section class="section badge-section" aria-labelledby="badges-title">
-        <div class="section-heading">
-          <p class="eyebrow">Badges and achievements</p>
-          <h2 id="badges-title">Proof you kept the packets moving.</h2>
-        </div>
-        <div class="badge-row">
-          <img src="/assets/badge-dns-detective.png" alt="DNS Detective badge">
-          <div>
-            <p>
-              Stack wins across fundamentals, subnetting, switching, routing, wireless, security,
-              troubleshooting, and automation. Good calls build streaks. Risky calls can cost energy.
-            </p>
+      <section id="game" class="section" aria-labelledby="game-title">
+        <div class="container">
+          <div class="split-head">
+            <h2 id="game-title">This is not a sleepy flashcard app.</h2>
+            <p class="lead">Every shift happens at one pixel-art desk. Switch between its consoles.</p>
           </div>
-          <img src="/assets/badge-network-superstar.png" alt="Network Superstar badge">
+          <div class="switch" data-switch>
+            <div class="seg" role="tablist" aria-label="Workstation consoles">
+              <button type="button" role="tab" id="t-learn" aria-controls="p-learn" aria-selected="true">Learning</button>
+              <button type="button" role="tab" id="t-ops" aria-controls="p-ops" aria-selected="false" tabindex="-1">Ops</button>
+              <button type="button" role="tab" id="t-mon" aria-controls="p-mon" aria-selected="false" tabindex="-1">Network Monitor</button>
+              <button type="button" role="tab" id="t-kb" aria-controls="p-kb" aria-selected="false" tabindex="-1">Knowledge Base</button>
+              <button type="button" role="tab" id="t-cable" aria-controls="p-cable" aria-selected="false" tabindex="-1">Cable challenge</button>
+            </div>
+            <section class="panel" role="tabpanel" id="p-learn" aria-labelledby="t-learn">
+              <div class="panel__text">
+                <h3>Learn the job first</h3>
+                <p>Hands-on lessons on troubleshooting, wireless and cabling. Fifteen good lessons earn your first promotion and open Ops.</p>
+              </div>
+              <figure class="frame frame--screen" data-slot="learn" data-kind="product" data-alt="Learning lab">
+                <img src="/assets/nss-desk.webp" width="720" height="1454" alt="Learning lab: Help Desk Network Tech training with a random lesson button" loading="lazy">
+              </figure>
+            </section>
+            <section class="panel" role="tabpanel" id="p-ops" aria-labelledby="t-ops">
+              <div class="panel__text">
+                <h3>Work the queue</h3>
+                <p>Help desk tickets, outages and the on-call pager. Pick a response in the ticket console, then read what it did.</p>
+              </div>
+              <figure class="frame frame--screen" data-slot="ops" data-kind="product" data-alt="Ticket console">
+                <img src="/assets/nss-ticket.webp" width="720" height="1481" alt="The ticket console sending a response, with the player at the keyboard" loading="lazy">
+              </figure>
+            </section>
+            <section class="panel" role="tabpanel" id="p-mon" aria-labelledby="t-mon">
+              <div class="panel__text">
+                <h3>Watch the network</h3>
+                <p>Drag devices around the topology, open their details, read port traffic and chase the switch that just raised an alert.</p>
+              </div>
+              <figure class="frame frame--screen" data-slot="monitor" data-kind="product" data-alt="Network Monitor">
+                <img src="/assets/nss-monitor.webp" width="720" height="1470" alt="Network Monitor: topology, simulated traffic and device watch" loading="lazy">
+              </figure>
+            </section>
+            <section class="panel" role="tabpanel" id="p-kb" aria-labelledby="t-kb">
+              <div class="panel__text">
+                <h3>Look it up</h3>
+                <p>A searchable reference with an article library per difficulty. Entries unlock as you rank up, and lessons link straight to them.</p>
+              </div>
+              <figure class="frame frame--screen" data-slot="kb" data-kind="product" data-alt="Knowledge Base">
+                <img src="/assets/nss-kb.webp" width="720" height="1479" alt="The Knowledge Base with search, categories and new entries" loading="lazy">
+              </figure>
+            </section>
+            <section class="panel" role="tabpanel" id="p-cable" aria-labelledby="t-cable">
+              <div class="panel__text">
+                <h3>Protect the streak</h3>
+                <p>At 10 All Clean, and every 10 after, plug the right cable into the right device to keep your streak alive.</p>
+              </div>
+              <figure class="frame frame--screen" data-slot="cable" data-kind="product" data-alt="Cable challenge">
+                <img src="/assets/nss-cable.webp" width="720" height="1467" alt="Cable Picker Puzzle: plug the load balancer back in" loading="lazy">
+              </figure>
+            </section>
+          </div>
         </div>
       </section>
 
-      <section class="section contact-section" aria-labelledby="contact-title">
-        <div class="section-heading">
-          <p class="eyebrow">Support</p>
-          <h2 id="contact-title">Need help with the app?</h2>
+      <section id="features" class="section section--panel" aria-labelledby="features-title">
+        <div class="container rows-layout">
+          <h2 id="features-title">New in version 2.0.</h2>
+          <dl class="rows">
+            <div><dt>Three difficulties</dt><dd>Easy, Standard and Advanced, each with its own library of lessons and work scenarios.</dd></div>
+            <div><dt>A guided first shift</dt><dd>New character, difficulty and persona setup, with guidance for your first visit to Ops.</dd></div>
+            <div><dt>Mini-games</dt><dd>Traffic Flow, Packet Gravity and Hacker Simulator, refreshed for the pixel console.</dd></div>
+            <div><dt>A soundtrack you earn</dt><dd>Two songs unlock with each promotion, from Level 2 to Level 7.</dd></div>
+            <div><dt>Your 1.x career</dt><dd>Import existing progress from local storage or iCloud.</dd></div>
+          </dl>
         </div>
-        <p>
-          For support, privacy questions, or App Store review follow-up, email
-          <a href="mailto:team.superstar@proton.me">team.superstar@proton.me</a>.
-        </p>
+      </section>
+
+      <section class="section" aria-labelledby="rank-title">
+        <div class="container ladder">
+          <div class="ladder__badges">
+            <img src="/assets/rank-network-engineer.webp" width="600" height="600" alt="Network Engineer rank badge" loading="lazy">
+            <img src="/assets/rank-network-superstar.webp" width="600" height="600" alt="Network Superstar rank badge" loading="lazy">
+          </div>
+          <div class="ladder__list">
+            <h2 id="rank-title">From first login to final boss energy.</h2>
+            <ol class="ranks">
+              <li>Network Noob</li>
+              <li>Help Desk Network Tech</li>
+              <li>Network Administrator</li>
+              <li>Network Engineer</li>
+              <li>Senior Network Engineer</li>
+              <li>Network Architect</li>
+              <li>Network Superstar</li>
+            </ol>
+            <p class="ladder__note">Stack wins across fundamentals, subnetting, switching, routing, wireless, security, troubleshooting and automation. The top rank comes with a Crown celebration and its own bonus track.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--panel close" aria-labelledby="contact-title">
+        <div class="container close__grid">
+          <div class="close__copy">
+            <h2 id="contact-title">Your shift starts now.</h2>
+            <div class="actions">
+              <a class="btn btn--primary" href="https://apps.apple.com/us/app/network-superstar/id6776142259" aria-label="Download Network Superstar on the App Store">Download on the App Store</a>
+            </div>
+            <p class="close__support">Need help with the app? For support, privacy questions, or App Store review follow-up, email <a class="text-link" href="mailto:team.superstar@proton.me">team.superstar@proton.me</a>.</p>
+          </div>
+          <img class="close__badge" src="/assets/badge-network-superstar.webp" width="600" height="600" alt="Network Superstar badge" loading="lazy">
+        </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <span>&copy; 2026 Network Superstar.</span>
-      <a href="/privacy">Privacy Policy</a>
-      <a href="mailto:team.superstar@proton.me">team.superstar@proton.me</a>
+      <div class="container site-footer__bar">
+        <span>&copy; 2026 Network Superstar.</span>
+        <nav class="site-footer__links" aria-label="Footer">
+          <a href="/privacy">Privacy Policy</a>
+          <a href="mailto:team.superstar@proton.me">team.superstar@proton.me</a>
+        </nav>
+      </div>
     </footer>
+    <script>
+      document.querySelectorAll('[data-switch]').forEach((root) => {
+        const tabs = [...root.querySelectorAll('[role="tab"]')];
+        const show = (tab, focus) => {
+          tabs.forEach((t) => {
+            const on = t === tab;
+            t.setAttribute('aria-selected', String(on));
+            t.tabIndex = on ? 0 : -1;
+            document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+          });
+          if (focus) tab.focus();
+        };
+        root.classList.add('is-ready');
+        show(tabs[0], false);
+        tabs.forEach((t, i) => {
+          t.addEventListener('click', () => show(t, false));
+          t.addEventListener('keydown', (e) => {
+            const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+            if (d) { e.preventDefault(); show(tabs[(i + d + tabs.length) % tabs.length], true); }
+          });
+        });
+      });
+    </script>
   </body>
 </html>
